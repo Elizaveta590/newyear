@@ -19,17 +19,17 @@ const IMAGE_ASPECTS = [1, 1, 1, 1, 1, 1];
 
 const FACE_NAMES = [
 
-  "ОДИН ДОМА",
+  "HOME ALONE",
 
-  "РОЖДЕСТВО НА ДВОИХ",
+  "LAST CHRISTMAS",
 
-  "ГРИНЧ",
+  "GRINCH",
 
-  "ПАРА НА ПРАЗДНИКИ",
+  "HOLIDATE",
 
-  "КЛАУС",
+  "KLAUS",
 
-  "ЁЛКИ"
+  "YOLKI"
 
 ];
 
