@@ -4,13 +4,13 @@ const IMAGE_SRCS = [
 
   "https://raw.githack.com/Elizaveta590/newyear/fcb749764c55c914d6acae5ea42df6ade001061c/two.png",
 
-  "https://github.com/Elizaveta590/newyear/blob/fcb749764c55c914d6acae5ea42df6ade001061c/three.png",
+  "https://raw.githack.com/Elizaveta590/newyear/3f16d9fcb1fffb2e964d500f307e0790abd51e9d/threeone.png",
 
-  "https://github.com/Elizaveta590/newyear/blob/fcb749764c55c914d6acae5ea42df6ade001061c/four.png",
+  "https://raw.githack.com/Elizaveta590/newyear/3f16d9fcb1fffb2e964d500f307e0790abd51e9d/fourone.png",
 
-  "https://github.com/Elizaveta590/newyear/blob/fcb749764c55c914d6acae5ea42df6ade001061c/five.png",
+  "https://raw.githack.com/Elizaveta590/newyear/3f16d9fcb1fffb2e964d500f307e0790abd51e9d/fiveone.png",
 
-  "https://github.com/Elizaveta590/newyear/blob/fcb749764c55c914d6acae5ea42df6ade001061c/six.png"
+  "https://raw.githack.com/Elizaveta590/newyear/3f16d9fcb1fffb2e964d500f307e0790abd51e9d/sixone.png"
 
 ];
 
